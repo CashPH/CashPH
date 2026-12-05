@@ -4,8 +4,6 @@
 
 Soy un apasionado del desarrollo de software de Aguascalientes, enfocado en construir aplicaciones web y móviles modernas, rápidas y escalables. Disfruto diseñar soluciones completas, desde interfaces atractivas hasta arquitecturas de bases de datos y seguridad de la información.
 
-Hablemos: [(https://wa.me/523344720896)]
-
 ---
 
 ### 🛠️ Stack Tecnológico
