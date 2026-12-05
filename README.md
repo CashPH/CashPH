@@ -35,7 +35,7 @@ Soy un apasionado del desarrollo de software de Aguascalientes, enfocado en cons
 
 ### 🚀 Sobre mí
 
-* 🔭 **Actualmente trabajando en:** Plataforma web para ServiMedica y Fluentsi.
+* 🔭 **Actualmente trabajando en:** Plataforma web para Hackathon.
 * 🌱 **Siempre aprendiendo:** Mejorando mi nivel de francés (avanzando más allá del A1) y explorando el ecosistema Web3.
 * 👯 **Me encantaría colaborar en:** Más hackathons y proyectos innovadores.
 * 💬 **Pregúntame sobre:** Desarrollo multiplataforma con Angular y Flutter, estrategias de optimización de aplicaciones.
